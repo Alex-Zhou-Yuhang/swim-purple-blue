@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@300;400;500&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -10,39 +12,39 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 3.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 3.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 3.9%;
-    --primary: 0 0% 9%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 0 0% 96.1%;
-    --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 96.1%;
-    --muted-foreground: 0 0% 45.1%;
-    --accent: 0 0% 96.1%;
-    --accent-foreground: 0 0% 9%;
+    --background: 195 25% 7%;
+    --foreground: 30 15% 86%;
+    --card: 195 25% 9%;
+    --card-foreground: 30 15% 86%;
+    --popover: 195 25% 9%;
+    --popover-foreground: 30 15% 86%;
+    --primary: 30 15% 86%;
+    --primary-foreground: 195 25% 7%;
+    --secondary: 195 20% 12%;
+    --secondary-foreground: 30 15% 86%;
+    --muted: 195 20% 15%;
+    --muted-foreground: 30 10% 70%;
+    --accent: 30 15% 86%;
+    --accent-foreground: 195 25% 7%;
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
-    --input: 0 0% 89.8%;
-    --ring: 0 0% 3.9%;
-    --chart-1: 12 76% 61%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
-    --radius: 0.5rem;
-    --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --destructive-foreground: 30 15% 86%;
+    --border: 195 15% 20%;
+    --input: 195 15% 20%;
+    --ring: 30 15% 86%;
+    --chart-1: 195 25% 25%;
+    --chart-2: 30 20% 75%;
+    --chart-3: 195 30% 35%;
+    --chart-4: 30 25% 65%;
+    --chart-5: 195 35% 45%;
+    --radius: 0.75rem;
+    --sidebar-background: 195 25% 9%;
+    --sidebar-foreground: 30 15% 86%;
+    --sidebar-primary: 30 15% 86%;
+    --sidebar-primary-foreground: 195 25% 7%;
+    --sidebar-accent: 195 20% 15%;
+    --sidebar-accent-foreground: 30 15% 86%;
+    --sidebar-border: 195 15% 20%;
+    --sidebar-ring: 30 15% 86%;
   }
   .dark {
     --background: 0 0% 3.9%;
@@ -86,5 +88,122 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+  }
+}
+
+@layer components {
+  .obsidian-bg {
+    background: #0B1215;
+  }
+  
+  .sandy-beige {
+    color: #E2D1C3;
+  }
+  
+  .geometric-divider {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem 0;
+  }
+  
+  .geometric-divider::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #E2D1C3;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    z-index: 1;
+  }
+  
+  .geometric-divider::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #E2D1C3, transparent);
+  }
+  
+  .stone-texture {
+    background: linear-gradient(135deg, #6B5B4A 0%, #8B7355 50%, #A07647 100%);
+    position: relative;
+    color: #0B1215;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(11, 18, 21, 0.3);
+    border: 1px solid rgba(226, 209, 195, 0.2);
+  }
+  
+  .stone-texture::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: 
+      radial-gradient(circle at 20% 80%, rgba(226, 209, 195, 0.2) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(226, 209, 195, 0.2) 0%, transparent 50%),
+      radial-gradient(circle at 50% 50%, rgba(11, 18, 21, 0.1) 0%, transparent 70%);
+    border-radius: inherit;
+  }
+  
+  .stone-texture:hover {
+    background: linear-gradient(135deg, #7D5A36 0%, #A07647 50%, #B68D66 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  .stone-texture:hover::before {
+    background-image: 
+      radial-gradient(circle at 20% 80%, rgba(226, 209, 195, 0.3) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(226, 209, 195, 0.3) 0%, transparent 50%);
+  }
+  
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease-out;
+  }
+  
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .animate-fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+  
+  .animate-delay-100 {
+    animation-delay: 0.1s;
+  }
+  
+  .animate-delay-200 {
+    animation-delay: 0.2s;
+  }
+  
+  .animate-delay-300 {
+    animation-delay: 0.3s;
+  }
+  
+  .desert-icon {
+    filter: drop-shadow(0 0 8px rgba(226, 209, 195, 0.3));
   }
 }
