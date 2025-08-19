@@ -43,7 +43,7 @@ export default function HomePage() {
   ]
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-blue-950">
       {/* Hero Carousel Section */}
       <section className="relative">
         <Carousel className="w-full">
@@ -89,14 +89,14 @@ export default function HomePage() {
       </section>
 
       {/* About Section */}
-      <section className="py-12 lg:py-16 bg-gradient-to-b from-white to-blue-50/30">
+      <section className="py-12 lg:py-16 bg-blue-950">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
               About Fast Lane Swimming
             </h2>
             <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto mb-6"></div>
-            <p className="text-lg text-gray-600 leading-relaxed">
+            <p className="text-lg text-gray-300 leading-relaxed">
               For over three decades, Fast Lane Swimming has been the premier destination for swimming lessons, 
               competitive training, and aquatic programs. Our experienced instructors and state-of-the-art facilities 
               provide a safe, supportive environment for swimmers of all ages and abilities.
@@ -109,10 +109,10 @@ export default function HomePage() {
                 <div className="w-20 h-20 bg-gradient-to-br from-blue-400 via-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
                   <Waves className="w-10 h-10 text-white" />
                 </div>
-                <CardTitle className="text-xl text-gray-800">Expert Instruction</CardTitle>
+                <CardTitle className="text-xl text-gray-500">Expert Instruction</CardTitle>
               </CardHeader>
               <CardContent>
-                <CardDescription className="text-gray-600">
+                <CardDescription className="text-gray-500">
                   Certified instructors with years of experience in teaching swimming techniques and water safety.
                 </CardDescription>
               </CardContent>
@@ -123,10 +123,10 @@ export default function HomePage() {
                 <div className="w-20 h-20 bg-gradient-to-br from-purple-400 via-purple-500 to-indigo-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
                   <Trophy className="w-10 h-10 text-white" />
                 </div>
-                <CardTitle className="text-xl text-gray-800">Competitive Excellence</CardTitle>
+                <CardTitle className="text-xl text-gray-500">Competitive Excellence</CardTitle>
               </CardHeader>
               <CardContent>
-                <CardDescription className="text-gray-600">
+                <CardDescription className="text-gray-500">
                   Our competitive squads have produced numerous state and national champions across all age groups.
                 </CardDescription>
               </CardContent>
@@ -137,10 +137,10 @@ export default function HomePage() {
                 <div className="w-20 h-20 bg-gradient-to-br from-indigo-400 via-indigo-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
                   <Users className="w-10 h-10 text-white" />
                 </div>
-                <CardTitle className="text-xl text-gray-800">Community Focus</CardTitle>
+                <CardTitle className="text-xl text-gray-500">Community Focus</CardTitle>
               </CardHeader>
               <CardContent>
-                <CardDescription className="text-gray-600">
+                <CardDescription className="text-gray-500">
                   Building a strong swimming community through inclusive programs and family-friendly activities.
                 </CardDescription>
               </CardContent>
@@ -150,14 +150,14 @@ export default function HomePage() {
       </section>
 
       {/* Programs Section */}
-      <section className="py-12 lg:py-16 bg-gradient-to-br from-blue-50 via-purple-50/30 to-indigo-50">
+      <section className="py-12 lg:py-16 bg-blue-950">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
               Our Programs
             </h2>
             <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-blue-600 mx-auto mb-6"></div>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <p className="text-lg text-gray-300 max-w-2xl mx-auto">
               From beginner lessons to elite competitive training, we offer comprehensive programs 
               tailored to every swimmer's needs and goals.
             </p>
@@ -180,8 +180,8 @@ export default function HomePage() {
                   <Heart className="w-5 h-5 text-blue-500" />
                   Learn to Swim
                 </CardTitle>
-                <CardDescription>
-                  Fundamental swimming skills and water safety for beginners
+                <CardDescription className="text-gray-500">
+                  Fundamental swimming skills
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -221,7 +221,7 @@ export default function HomePage() {
                   <Award className="w-5 h-5 text-purple-500" />
                   Club Squads
                 </CardTitle>
-                <CardDescription>
+                <CardDescription className="text-gray-500">
                   Competitive training for aspiring swimmers
                 </CardDescription>
               </CardHeader>
@@ -262,7 +262,7 @@ export default function HomePage() {
                   <Target className="w-5 h-5 text-indigo-500" />
                   Adult Programs
                 </CardTitle>
-                <CardDescription>
+                <CardDescription className="text-gray-500">
                   Swimming lessons and fitness programs for adults
                 </CardDescription>
               </CardHeader>
@@ -291,14 +291,14 @@ export default function HomePage() {
       </section>
 
       {/* Locations Section */}
-      <section className="py-12 lg:py-16 bg-gradient-to-b from-white to-blue-50/30">
+      <section className="py-12 lg:py-16 bg-blue-950">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
               Our Locations
             </h2>
             <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-indigo-600 mx-auto mb-6"></div>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <p className="text-lg text-gray-300 max-w-2xl mx-auto">
               Conveniently located facilities with modern amenities and professional instruction.
             </p>
           </div>
@@ -412,14 +412,15 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 lg:py-16 bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 text-white relative overflow-hidden">
+      <section className="py-12 lg:py-16 bg-blue-950 text-white relative overflow-hidden">
         <div className="absolute inset-0">
           <Image
             src="/sunset-pool.png"
             alt="Swimming pool"
             fill
-            className="object-cover opacity-20"
+            className="object-cover"
           />
+          <div className="absolute inset-0 bg-gradient-to-br from-blue-900/70 via-purple-900/70 to-indigo-900/70"></div>
         </div>
         <div className="relative container mx-auto px-4 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 drop-shadow-lg">
